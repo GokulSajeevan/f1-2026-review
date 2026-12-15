@@ -1,0 +1,6 @@
+fastf1
+pandas
+matplotlib
+seaborn
+jupyter
+pyarrow

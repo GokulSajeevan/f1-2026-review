@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# FastF1 cache (large, re-downloadable)
+cache/*
+!cache/.gitkeep
+
+# Generated outputs
+data/*
+!data/.gitkeep
+# charts/ is committed: report charts are shown in the README and the
+# carousel PNGs/PDF are linked from it
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
