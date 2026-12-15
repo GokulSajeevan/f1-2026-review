@@ -163,8 +163,7 @@ python -m src.charts         # charts/report/ and charts/carousel/ (--style repo
 | `charts/report/` | Analytical charts (1600×1000) used in this README |
 | `charts/carousel/` | LinkedIn carousel: 8 slides (1080×1350) and `f1_2026_carousel.pdf` |
 | `fonts/` | Titillium Web for the carousel (SIL Open Font License, `fonts/OFL.txt`) |
-| `post/` | LinkedIn post draft |
-| `notebooks/` | Space for exploration |
+
 
 ## Licence
 
